@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotelufa & Filhos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo-area" onclick="scrollToTop(); return false;">
+                <div class="logo-text">
+                    <h1>Rotelufa & Filhos</h1>
+                    <p>Comércio e Prestação de Serviços</p>
+                </div>
+            </a>
+            <nav>
+                <a href="#home" class="active">Início</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre Nós</a>
+                <a href="#contactos">Contactos</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="section-hero">
+            <div class="hero-container">
+                <div class="hero-left">
+                    <div class="hero-line"></div>
+                    <h2>ROTELUFA & Filhos</h2>
+                    <p style="text-align: justify;">A Data Management da ROTELUFA & Filhos Comércio e Prestação de Serviços, é uma empresa de personalidade jurídica, autonomia administrativa, financeira e patrimonial que tem como missão, facilitar a  implementação de base de dados, recolha e tratamento de dados</p>
+                </div>
+                <div class="slider-container">
+                    <div class="slide active" data-fallback="Design Workspace">
+                        <img src="images/tooplate-creative-01.jpg" alt="Design workspace">
+                    </div>
+                    <div class="slide" data-fallback="Creative Work">
+                        <img src="images/tooplate-creative-02.jpg" alt="Creative work">
+                    </div>
+                    <div class="slide" data-fallback="Web Design">
+                        <img src="images/tooplate-creative-03.jpg" alt="Web design">
+                    </div>
+                    <div class="slider-dots">
+                        <div class="dot active" onclick="currentSlide(0)"></div>
+                        <div class="dot" onclick="currentSlide(1)"></div>
+                        <div class="dot" onclick="currentSlide(2)"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="section-services">
+            <div class="services-container">
+                <!--<h2 class="section-title">Missão | Visão | Valores</h2>-->
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-number">Missão</div>
+                        <!--<h3>Web Design</h3>-->
+                        <p>Proporcionar a melhor experiência de recolha de dados para melhor</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-number">Visão</div>
+                        <!--<h3>Development</h3>-->
+                        <p>Ser reconhecida como a Instituição de Referência em Angola.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-number">Valores</div>
+                        <!--<h3>Branding</h3>-->
+                        <p>sakdbkasbdbvsbjvbsdjklvbjksdbksabkjbjsbvjkbdsjkvbdsjkbvjkdsblkjdsbvjkdsbvbsjkbjsdbvkaslbsdfdsfdsfsdfdsfsafdsfsdfdsfsdfsfsfsfsfsd fsdfsfsd dsfsdfas fds</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Cursos-->
+        <section id="cursos" class="section-portfolio">
+            <div class="portfolio-container">
+                <h2 class="section-title">Cursos</h2>
+                <div class="portfolio-grid">
+
+                    <div class="portfolio-item">
+                        <a href="#" class="whatsapp-card-btn" target="_blank" onclick="event.stopPropagation();">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#f9faf9" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <img src="images/tooplate-creative-25.jpg" alt="Project Epsilon" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Formação de Técnicos de Recolha de Dados</h3>
+                            <p>...........?????????????</p>
+                        </div>
+                        <div class="portfolio-data" hidden>
+                            <p class="description">Aprimore suas habilidades essenciais para melhor realizar o exercício de recolha de dados, detectar desinformação…
+                            escolhas mais informadas em sua vida profissional e pessoal.
+                            Neste curso, você irá:
+                            Desenvolva as habilidades para reconhecer informações falsas e desinformação e compreenda como o conteúdo gerado por IA pode distorcer a verdade. 
+                            Aprimore sua capacidade de avaliar fontes de forma eficaz, questionando a credibilidade, as evidências e as intenções. 
+                            Explore o impacto dos vieses que influenciam a tomada de decisões e aprenda estratégias para neutralizá-los.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <a href="#" class="whatsapp-card-btn" target="_blank" onclick="event.stopPropagation();">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#f9faf9" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <img src="images/tooplate-creative-26.jpg" alt="Project Zeta" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Formação de Técnicos de IA</h3>
+                            <p>..........?????????</p>
+                        </div>
+                        <div class="portfolio-data" hidden>
+                            <p class="description">Desenvolva uma compreensão básica de IA e aprenda como ela está transformando a economia, a educação, as indústrias e o cotidiano.
+                            Neste curso, você irá:
+                            Desenvolva as habilidades para reconhecer informações falsas e desinformação e compreenda como o conteúdo gerado por IA pode distorcer a verdade. 
+                            Aprimore sua capacidade de avaliar fontes de forma eficaz, questionando a credibilidade, as evidências e as intenções. 
+                            Explore o impacto dos vieses que influenciam a tomada de decisões e aprenda estratégias para neutralizá-los.
+                            Obtenha ferramentas práticas para verificar informações usando técnicas como busca reversa de imagens, análise de metadados e recursos confiáveis de verificação de fatos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Fim cursos-->
+
+        <!-- PORTFOLIO SECTION -->
+        <section id="servicos" class="section-portfolio">
+            <div class="portfolio-container">
+                <h2 class="section-title">Serviços</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <a href="#" class="whatsapp-card-btn" target="_blank" onclick="event.stopPropagation();">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#f9faf9" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <img src="images/tooplate-creative-21.jpg" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Implementação de Base de Dados</h3>
+                            <p>......?????</p>
+                        </div>
+                        <div class="portfolio-data" hidden>
+                            <p class="description">
+                            A Data Management tem vindo a implementar Base de dados para organizações do 3º sector (ONGs) e pequenas empresas, fruto de uma série de experiências acumuladas por anos trabalhando no 3º sector</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <a href="#" class="whatsapp-card-btn" target="_blank" onclick="event.stopPropagation();">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#f9faf9" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <img src="images/tooplate-creative-22.jpg" alt="Project Beta" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Serviços de Recolha e Tratamento de Dados</h3>
+                            <p>...........?????</p>
+                        </div>
+                        <div class="portfolio-data" hidden>
+                            <p class="description">
+                            A Data Management presta apoio nos serviços de recolha de dados para Estudos como linha de Bases, Medline e Avaliação final, Pesquisas sociais diversas, e Investigações científicas, junto das diferentes entidades como Empresas e Consultores Individuais.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <a href="#" class="whatsapp-card-btn" target="_blank" onclick="event.stopPropagation();">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#f9faf9" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <img src="images/tooplate-creative-23.jpg" alt="Project Gamma" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Serviços de Transcrição de Dados</h3>
+                            <p>........??????</p>
+                        </div>
+                        <div class="portfolio-data" hidden>
+                            <p class="description">dasjbdas fjdsjkflsdf nfds flsd fjdsklf skl fsdfl kdsj fdsf jsdkaf kjds fdsflkjds</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <a href="#" class="whatsapp-card-btn" target="_blank" onclick="event.stopPropagation();">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#f9faf9" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <img src="images/tooplate-creative-24.jpg" alt="Project Delta" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Elaboração de histórias de sucesso</h3>
+                            <p>.............??????????</p>
+                        </div>
+                        <div class="portfolio-data" hidden>
+                            <p class="description">A Rotelufa prima por dar aos seus clientes o melhor, apresentando produtos que expressa e demonstra o verdadeiro sentido de sucesso narrados em escrita e vídeos de curta metragem.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="sobre" class="section-about">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="about-container">
+                <div class="about-content">
+                    <h3>Por que nos escolher?</h3>
+                    <p>Acreditamos no poder da simplicidade. Cada projeto que assumimos é abordado com um compromisso com a excelência, princípios de design minimalista e uma profunda compreensão da estratégia digital.</p>
+                    <p>Nossa equipe reúne designers, desenvolvedores e estrategistas que compartilham a paixão por criar experiências digitais significativas.</p>
+                </div>
+                <div class="about-blocks">
+                    <div class="about-block">
+                        <h4>Certificação</h4>
+                        <p>Todas os cursos na ROTELUFA & Filhos são certificados pelo Instituto Nacional de Emprego e Formação Profissional - INEFOP</p>
+                    </div>
+                    <div class="about-block">
+                        <h4>Conhecimento técnico</h4>
+                        <p>Conjunto de tecnologias modernas que garantem desempenho, segurança e escalabilidade.</p>
+                    </div>
+                    <div class="about-block">
+                        <h4>Outros Serviços</h4>
+                        <p>Brevemente disponibilizaremos os seguintes serviços: <br>
+                        TV ROTELUFA<br>
+                        Boleia do Texas - ROTELUFA car<br>
+                        Rotelufa perfume<br>
+                        Rotelufa Podcast <br>
+                        MODA Rotelufa<br>
+                        Wash Rotelufa  
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contactos" class="section-contact">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Entre em contato</h3>
+                    <p>Pronto para dar vida à sua visão? Entre em contato conosco e vamos conversar sobre como podemos ajudar a elevar sua marca e criar algo extraordinário juntos.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <label>Redes Sociais</label>
+                            
+                            <div class="icon-text">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#25D366" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                                <a href="https://wa.me/244933474994" target="_blank">+244 900 000 000</a>
+                            </div>
+                            <!-- Facebook -->
+                            <div class="icon-text">
+                                <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="currentColor" d="M12 2.04C6.5 2.04 2 6.53 2 12.04c0 5.04 3.66 9.23 8.44 9.93v-7.07H7.9v-2.86h2.54V9.7c0-2.51 1.53-3.88 3.76-3.88c1.08 0 2.01.19 2.28.28v2.5h-1.47c-1.2 0-1.44.57-1.44 1.41v1.85h2.89l-.47 2.86h-2.42v7.07C19.34 21.27 23 17.08 23 12.04C23 6.53 18.5 2.04 12 2.04z"/>
+                                </svg>
+                                <a href="https://facebook.com/xdeltechcenter" target="_blank">Rotelufa & Filhos Lda</a>
+                            </div>
+                            <div class="icon-text">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M7.75 2C4.57 2 2 4.57 2 7.75v8.5C2 19.43 4.57 22 7.75 22h8.5C19.43 22 22 19.43 22 16.25v-8.5C22 4.57 19.43 2 16.25 2h-8.5zm0 2h8.5C18.01 4 20 5.99 20 7.75v8.5c0 1.76-1.99 3.75-3.75 3.75h-8.5C5.99 20 4 18.01 4 16.25v-8.5C4 5.99 5.99 4 7.75 4zm4.25 2.5A5.5 5.5 0 1 0 17.5 12 5.51 5.51 0 0 0 12 6.5zm0 2A3.5 3.5 0 1 1 8.5 12 3.5 3.5 0 0 1 12 8.5zm4.75-3.25a1.25 1.25 0 1 0 1.25 1.25 1.25 1.25 0 0 0-1.25-1.25z"/>
+                            </svg><a href="https://facebook.com/xdeltechcenter" target="_blank">Instagram</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <label>Email</label>
+                            <div class="icon-text">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5l-8-5V6l8 5l8-5v2z"/>
+                            </svg>
+                            <a href="mailto:xdeltechcenter@gmail.com" class="email-btn" target="_blank">rotelufa&filhoslda@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <label>Contactos</label>
+                            <div class="icon-text">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24c1.12.37 2.33.57 3.57.57c.55 0 1 .45 1 1V20c0 .55-.45 1-1 1c-9.39 0-17-7.61-17-17c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1c0 1.25.2 2.46.57 3.57c.12.35.03.75-.24 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <a href="tel:+244999000000">+244 900 000 000</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <label>Localização</label>
+                            <p>Camama, Rua 11<br>Luanda, Angola</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Válido</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group full-width"> 
+                        <label for="subject">Assunto</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO MODAL -->
+        <div id="portfolioModal" class="portfolio-modal">
+            <div class="modal-content">
+                <button class="modal-close" onclick="closePortfolioModal()">&times;</button>
+                <img id="modalImage" src="" alt="" class="modal-image">
+                <div class="modal-details">
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalCategory"></p>
+                    <p id="modalDescription"></p>
+                    <ul id="modalFeatures"></ul>
+                    <a href="#" id="modalVisitBtn" class="modal-visit-btn" target="_blank">
+                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#25D366" d="M17.472 14.621c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                    Falar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Rotelufa & Filhos | Todos os Direitos Reservados<br> WebSite Desenvolvido pela <a href="https://xdeltechcenter.github.io/siteoficial/" target="_blank" rel="nofollow">XDEL Tech Center</a></p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+	<script src="action.js"></script>
+</body>
+</html>
